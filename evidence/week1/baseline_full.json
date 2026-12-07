@@ -1,0 +1,121 @@
+{
+  "mode": "full",
+  "description": "CPU only; file reading, warm-up and scoring are outside timing",
+  "architecture": "armv7l",
+  "board_model": "",
+  "numpy": "1.21.5",
+  "library": "prebuilt ARMv7 hard-float",
+  "records": [
+    "100",
+    "103",
+    "105",
+    "111",
+    "113",
+    "117",
+    "121",
+    "123",
+    "200",
+    "201",
+    "202",
+    "210",
+    "212",
+    "213",
+    "214",
+    "219",
+    "221",
+    "222",
+    "228",
+    "231",
+    "232",
+    "233",
+    "234"
+  ],
+  "counts": {
+    "reference": 51662,
+    "predicted": 51712,
+    "matched": 51431,
+    "correct": 47683
+  },
+  "metrics": {
+    "detection_sensitivity": 0.9955286283922419,
+    "detection_ppv": 0.9945660581683168,
+    "matched_int8_accuracy": 0.9271256635103342,
+    "end_to_end_fraction": 0.9229801401416902
+  },
+  "timing": {
+    "total_seconds_by_repetition": [
+      74.82486257599953,
+      74.80653996000024,
+      74.83985620800058
+    ],
+    "median_total_seconds": 74.82486257599953,
+    "median_ms_per_detected_beat": 1.4469535615717732,
+    "detected_beats_per_second": 691.1071830900615,
+    "stage_seconds_by_repetition": [
+      [
+        23.639055143000178,
+        30.905682095999964,
+        20.28012533699939
+      ],
+      [
+        23.621323833999668,
+        30.86936781199961,
+        20.31584831400096
+      ],
+      [
+        23.67601011900024,
+        30.904388260999667,
+        20.259457828000677
+      ]
+    ],
+    "stage_order": [
+      "input conversion and QRS",
+      "window and RR",
+      "CNN and argmax"
+    ]
+  },
+  "confusion_labels": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "matched_confusion": [
+    [
+      45006,
+      288,
+      40,
+      492,
+      4
+    ],
+    [
+      1683,
+      173,
+      20,
+      14,
+      0
+    ],
+    [
+      722,
+      1,
+      2500,
+      103,
+      0
+    ],
+    [
+      371,
+      0,
+      4,
+      4,
+      0
+    ],
+    [
+      5,
+      0,
+      1,
+      0,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "architecture": "armv7l",
+  "python": "3.10.4",
+  "python_executable": "/usr/local/share/pynq-venv/bin/python3",
+  "pytorch_version": "1.13.0a0+git7c98e70",
+  "numpy_version": "1.23.5",
+  "backend": "PyTorch CPU FP32",
+  "measured_on_armv7": true,
+  "mode": "full",
+  "repeat": 3,
+  "fixture_beats": 1024,
+  "torch_threads": 1,
+  "torch_interop_threads": 1,
+  "openblas_num_threads": "1",
+  "input_shape": [
+    1,
+    1,
+    187
+  ],
+  "rr_shape": [
+    1,
+    2
+  ],
+  "classes": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "numerical_verification": "PASS",
+  "maximum_absolute_logit_difference": 1.049041748046875e-05,
+  "fixture_accuracy": 0.9208984375,
+  "fixture_note": "Uniform subset of 51,662 held-out reference-centered beats; full mode is all 1,024 fixture beats, not all test beats",
+  "fp32_pytorch": {
+    "total_seconds_by_repetition": [
+      2.4273427959997207,
+      2.410020648999307,
+      2.534384175000014
+    ],
+    "median_ms_per_inference": 2.3704519492184772,
+    "batch_size": 1,
+    "inferences_per_repetition": 1024,
+    "timing_scope": "PyTorch CNN forward and Python invocation; I/O, preprocessing, input conversion and verification excluded"
+  },
+  "framework_requirement": "Real PyTorch A9 floating-point CPU baseline measured",
+  "package_source": "maxisoft/pytorch-arm community wheel, torch 1.13.0a0+git7c98e70"
+}

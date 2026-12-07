@@ -1,0 +1,38 @@
+{
+  "architecture": "armv7l",
+  "python": "3.10.4 (main, Apr  2 2022, 09:04:19) [GCC 11.2.0]",
+  "library": "prebuilt ARMv7 hard-float C++ CPU kernels",
+  "measured_on_armv7": true,
+  "mode": "full",
+  "fixture_beats": 1024,
+  "repeat": 3,
+  "fixture_description": "Uniform indices across 51,662 reference-centered held-out test beats; not full test accuracy",
+  "numerical_verification": "PASS",
+  "fp32_native": {
+    "total_seconds_by_repetition": [
+      1.0552865090000125,
+      1.0521760719999804,
+      1.0528717959999767
+    ],
+    "median_ms_per_inference": 1.0281951132812273,
+    "batch_size": 1,
+    "inferences_per_repetition": 1024,
+    "timing_scope": "CNN forward + Python call overhead; input transforms, file I/O and verification excluded"
+  },
+  "qat_int8_native": {
+    "total_seconds_by_repetition": [
+      0.6073714019999841,
+      0.6083524240000031,
+      0.6066723870000033
+    ],
+    "median_ms_per_inference": 0.5931361347656094,
+    "batch_size": 1,
+    "inferences_per_repetition": 1024,
+    "timing_scope": "CNN forward + Python call overhead; input transforms, file I/O and verification excluded"
+  },
+  "fixture_accuracy": {
+    "fp32": 0.9208984375,
+    "qat_int8": 0.9345703125
+  },
+  "framework_requirement": "Native C++ is an alternative A9 baseline; instructor acceptance of replacing PyTorch/Keras is pending."
+}
