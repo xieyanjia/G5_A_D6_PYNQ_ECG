@@ -1,0 +1,87 @@
+{
+  "mode": "quick",
+  "description": "CPU only; file reading, warm-up and scoring are outside timing",
+  "architecture": "x86_64",
+  "board_model": "",
+  "numpy": "2.3.5",
+  "library": "native g++ build",
+  "records": [
+    "200"
+  ],
+  "counts": {
+    "reference": 2600,
+    "predicted": 2602,
+    "matched": 2595,
+    "correct": 2474
+  },
+  "metrics": {
+    "detection_sensitivity": 0.9980769230769231,
+    "detection_ppv": 0.9973097617217525,
+    "matched_int8_accuracy": 0.9533718689788054,
+    "end_to_end_fraction": 0.9515384615384616
+  },
+  "timing": {
+    "total_seconds_by_repetition": [
+      0.19953469800020684
+    ],
+    "median_total_seconds": 0.19953469800020684,
+    "median_ms_per_detected_beat": 0.07668512605695882,
+    "detected_beats_per_second": 13040.338477858637,
+    "stage_seconds_by_repetition": [
+      [
+        0.05895532500016998,
+        0.04466945600006511,
+        0.09590991699997176
+      ]
+    ],
+    "stage_order": [
+      "input conversion and QRS",
+      "window and RR",
+      "CNN and argmax"
+    ]
+  },
+  "confusion_labels": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "matched_confusion": [
+    [
+      1739,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      29,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      85,
+      0,
+      734,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ]
+}
