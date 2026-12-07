@@ -1,0 +1,367 @@
+{
+  "classes": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "framework": "2.7.1+cpu",
+  "parameter_count": 2951,
+  "quantization": "Fixed-grid W8A8 QAT; symmetric INT8 input/weights/activations, INT32 bias/logits, Q24 requantization",
+  "train_reference_windows": 38727,
+  "validation_reference_windows": 10321,
+  "test_records": [
+    "100",
+    "103",
+    "105",
+    "111",
+    "113",
+    "117",
+    "121",
+    "123",
+    "200",
+    "201",
+    "202",
+    "210",
+    "212",
+    "213",
+    "214",
+    "219",
+    "221",
+    "222",
+    "228",
+    "231",
+    "232",
+    "233",
+    "234"
+  ],
+  "seed": 17,
+  "epochs": 8,
+  "selected_epoch": 1,
+  "initial_validation_score": 0.5708730085367322,
+  "best_validation_score": 0.452943398944195,
+  "selection": "Mean of 0.65 * macro-F1(N/S/V/F) + 0.35 * accuracy on validation reference and automatic windows only",
+  "qat_finetuning_seconds_on_host": 23.287500385000385,
+  "evaluation_device": "x86_64 host; accuracy evaluation only, no PYNQ timing",
+  "patient_split_note": "16 training records, 5 validation records, 23 test records; records 201 and 202 kept together in test",
+  "float_validation_logit_bias": [
+    0.0,
+    0.5,
+    -2.0,
+    0.0,
+    0.0
+  ],
+  "reference_windows": {
+    "float_fp32": {
+      "count": 51662,
+      "accuracy": 0.9265417521582594,
+      "macro_f1_nsvf": 0.49156801939947187,
+      "macro_f1_all5": 0.3932544155195775,
+      "recall_by_class": {
+        "N": 0.9830652543481103,
+        "S": 0.0910941475826972,
+        "V": 0.7542422469280281,
+        "F": 0.01282051282051282,
+        "Q": 0.0
+      },
+      "confusion_rows_true_columns_predicted": [
+        [
+          45105,
+          287,
+          42,
+          437,
+          11
+        ],
+        [
+          1725,
+          179,
+          43,
+          17,
+          1
+        ],
+        [
+          728,
+          1,
+          2578,
+          110,
+          1
+        ],
+        [
+          380,
+          0,
+          5,
+          5,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "ptq_int8": {
+      "count": 51662,
+      "accuracy": 0.9264449692230265,
+      "macro_f1_nsvf": 0.4910245814575502,
+      "macro_f1_all5": 0.39281966516604017,
+      "recall_by_class": {
+        "N": 0.982738328756375,
+        "S": 0.08854961832061069,
+        "V": 0.7589233469865418,
+        "F": 0.010256410256410256,
+        "Q": 0.0
+      },
+      "confusion_rows_true_columns_predicted": [
+        [
+          45090,
+          274,
+          39,
+          472,
+          7
+        ],
+        [
+          1731,
+          174,
+          43,
+          17,
+          0
+        ],
+        [
+          710,
+          1,
+          2594,
+          112,
+          1
+        ],
+        [
+          380,
+          0,
+          6,
+          4,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "qat_int8": {
+      "count": 51662,
+      "accuracy": 0.9330649219929542,
+      "macro_f1_nsvf": 0.4984513927495243,
+      "macro_f1_all5": 0.39876111419961946,
+      "recall_by_class": {
+        "N": 0.9803844644958808,
+        "S": 0.07022900763358779,
+        "V": 0.9014043300175542,
+        "F": 0.007692307692307693,
+        "Q": 0.0
+      },
+      "confusion_rows_true_columns_predicted": [
+        [
+          44982,
+          158,
+          186,
+          551,
+          5
+        ],
+        [
+          1673,
+          138,
+          139,
+          15,
+          0
+        ],
+        [
+          311,
+          0,
+          3081,
+          26,
+          0
+        ],
+        [
+          372,
+          0,
+          15,
+          3,
+          0
+        ],
+        [
+          4,
+          0,
+          3,
+          0,
+          0
+        ]
+      ]
+    },
+    "qat_fakequant_integer_prediction_agreement": 1.0
+  },
+  "matched_automatic_windows": {
+    "float_fp32": {
+      "count": 51431,
+      "accuracy": 0.9273784293519473,
+      "macro_f1_nsvf": 0.4912049595995497,
+      "macro_f1_all5": 0.39296396767963976,
+      "recall_by_class": {
+        "N": 0.98260964433777,
+        "S": 0.09417989417989418,
+        "V": 0.7459410703547805,
+        "F": 0.010554089709762533,
+        "Q": 0.0
+      },
+      "confusion_rows_true_columns_predicted": [
+        [
+          45033,
+          293,
+          46,
+          452,
+          6
+        ],
+        [
+          1676,
+          178,
+          21,
+          14,
+          1
+        ],
+        [
+          742,
+          1,
+          2481,
+          101,
+          1
+        ],
+        [
+          371,
+          0,
+          4,
+          4,
+          0
+        ],
+        [
+          5,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "ptq_int8": {
+      "count": 51431,
+      "accuracy": 0.9271256635103342,
+      "macro_f1_nsvf": 0.4913544326095254,
+      "macro_f1_all5": 0.3930835460876203,
+      "recall_by_class": {
+        "N": 0.9820205105825879,
+        "S": 0.09153439153439154,
+        "V": 0.751653638003608,
+        "F": 0.010554089709762533,
+        "Q": 0.0
+      },
+      "confusion_rows_true_columns_predicted": [
+        [
+          45006,
+          288,
+          40,
+          492,
+          4
+        ],
+        [
+          1683,
+          173,
+          20,
+          14,
+          0
+        ],
+        [
+          722,
+          1,
+          2500,
+          103,
+          0
+        ],
+        [
+          371,
+          0,
+          4,
+          4,
+          0
+        ],
+        [
+          5,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "qat_int8": {
+      "count": 51431,
+      "accuracy": 0.933989228286442,
+      "macro_f1_nsvf": 0.5011814353591962,
+      "macro_f1_all5": 0.400945148287357,
+      "recall_by_class": {
+        "N": 0.9798603534802531,
+        "S": 0.07407407407407407,
+        "V": 0.8977751052315093,
+        "F": 0.0079155672823219,
+        "Q": 0.0
+      },
+      "confusion_rows_true_columns_predicted": [
+        [
+          44907,
+          153,
+          189,
+          579,
+          2
+        ],
+        [
+          1653,
+          140,
+          82,
+          15,
+          0
+        ],
+        [
+          322,
+          0,
+          2986,
+          18,
+          0
+        ],
+        [
+          366,
+          0,
+          10,
+          3,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "qat_fakequant_integer_prediction_agreement": 1.0
+  },
+  "end_to_end_fraction": {
+    "float_fp32": 0.9232317757732956,
+    "ptq_int8": 0.9229801401416902,
+    "qat_int8": 0.9298130153691301
+  },
+  "qat_minus_float_accuracy_percentage_points_reference": 0.6523169834694809
+}

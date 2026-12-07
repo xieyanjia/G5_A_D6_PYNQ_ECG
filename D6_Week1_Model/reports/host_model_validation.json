@@ -1,0 +1,50 @@
+{
+  "architecture": "x86_64",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "library": "native C++ CPU kernels (host; NOT a PYNQ measurement)",
+  "measured_on_armv7": false,
+  "mode": "full",
+  "fixture_beats": 1024,
+  "repeat": 3,
+  "fixture_description": "Uniform indices across 51,662 reference-centered held-out test beats; not full test accuracy",
+  "numerical_verification": "PASS",
+  "fp32_native": {
+    "total_seconds_by_repetition": [
+      0.036811517999922216,
+      0.030028263000531297,
+      0.03411541700006637
+    ],
+    "median_ms_per_inference": 0.03331583691412732,
+    "batch_size": 1,
+    "inferences_per_repetition": 1024,
+    "timing_scope": "CNN forward + Python call overhead; input transforms, file I/O and verification excluded"
+  },
+  "qat_int8_native": {
+    "total_seconds_by_repetition": [
+      0.036321915999906196,
+      0.03536760100087122,
+      0.03547775500010175
+    ],
+    "median_ms_per_inference": 0.03464624511728687,
+    "batch_size": 1,
+    "inferences_per_repetition": 1024,
+    "timing_scope": "CNN forward + Python call overhead; input transforms, file I/O and verification excluded"
+  },
+  "fixture_accuracy": {
+    "fp32": 0.9208984375,
+    "qat_int8": 0.9345703125
+  },
+  "framework_requirement": "Native C++ is an alternative A9 baseline; instructor acceptance of replacing PyTorch/Keras is pending.",
+  "fp32_pytorch": {
+    "total_seconds_by_repetition": [
+      0.06746997800019017,
+      0.06061111399958463,
+      0.06313052699988475
+    ],
+    "median_ms_per_inference": 0.06165090527332495,
+    "batch_size": 1,
+    "inferences_per_repetition": 1024,
+    "timing_scope": "CNN forward + Python call overhead; input transforms, file I/O and verification excluded"
+  },
+  "pytorch_version": "2.7.1+cpu"
+}

@@ -1,0 +1,26 @@
+{
+  "arm_binary": "/workspace/scratch/af0f1e0d1f83/D6_Week1_Model/lib/models_armv7hf.so: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, with debug_info, not stripped",
+  "arm_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-a9\"\n  Tag_CPU_arch: v7\n  Tag_CPU_arch_profile: Application\n  Tag_ARM_ISA_use: Yes\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_FP_arch: VFPv3\n  Tag_Advanced_SIMD_arch: NEONv1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_RW_data: PC-relative\n  Tag_ABI_PCS_RO_data: PC-relative\n  Tag_ABI_PCS_GOT_use: GOT-indirect\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_VFP_args: VFP registers\n  Tag_ABI_optimization_goals: Prefer Speed\n  Tag_CPU_unaligned_access: v6\n  Tag_FP_HP_extension: Allowed\n  Tag_ABI_FP_16bit_format: IEEE 754\n  Tag_MPextension_use: Allowed\n  Tag_Virtualization_use: TrustZone\n",
+  "arm_execution_status": "Not executed here; user must run a9_model_baseline.py on PYNQ-Z2",
+  "compiler_flags": [
+    "-O3",
+    "-std=c++14",
+    "-shared",
+    "-fPIC",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "arm_target": "arm-linux-gnueabihf.2.17 / cortex_a9",
+  "fixture_count": 1024,
+  "float_logit_tolerance": {
+    "atol": 3e-05,
+    "rtol": 3e-05
+  },
+  "qat_int32_logits": "exact match to NumPy integer reference on all fixture examples",
+  "sha256": {
+    "lib/models_host.so": "f5dc565e73c4520ab27ab854bec70d284b48b3857d7aaf9281e8d4d57a8eae67",
+    "lib/models_armv7hf.so": "42bcbea6129b9622a23fd70a092eaaffd810dcb8bf1c3552316ed7f8201999c5",
+    "models/float.pt": "bb328605fdfccaf3ac527ec75824743aea8be584e632d9b19d4dc56675961df7",
+    "models/qat.pt": "d13232b09017f30958c09dda23238aa45644bdb727ad040f7c2cbbaa3d42d098"
+  }
+}
